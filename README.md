@@ -1,70 +1,115 @@
-# Getting Started with Create React App
+# React Banking Application 🏦
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A fully functional **React Banking App** with Login, Signup, Dashboard, and banking features like Deposit, Withdraw, Transfer, Transaction History, and Profile Management. This app uses **localStorage** for user data persistence.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## Features ✨
 
-### `npm start`
+* **User Authentication**: Login and Signup with validation.
+* **Dashboard**: Personalized user dashboard with sidebar navigation.
+* **Deposit & Withdraw**: Update your account balance.
+* **Quick Transfer**: Transfer money to other registered users.
+* **Transaction History**: Keep track of all transactions.
+* **Profile Management**: Update name and password.
+* **Logout**: Securely log out from the account.
+* **Responsive Design**: Clean and modern UI using CSS.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Tech Stack 💻
 
-### `npm test`
+* **Frontend**: React, React Router v6
+* **State Management**: useState, useEffect
+* **Storage**: localStorage for users and transactions
+* **Styling**: CSS
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## Folder Structure 📁
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```
+banking-app/
+├─ public/
+├─ src/
+│  ├─ components/
+│  │  ├─ Dashboard.js
+│  │  ├─ Deposit.js
+│  │  ├─ Withdraw.js
+│  │  ├─ Transfer.js
+│  │  ├─ TransactionHistory.js
+│  │  ├─ Profile.js
+│  │  ├─ Navbar.js
+│  │  ├─ Sidebar.js
+│  │  ├─ Login.js
+│  │  ├─ Signup.js
+│  │  └─ Home.js
+│  ├─ App.js
+│  └─ App.css
+├─ package.json
+└─ README.md
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Installation ⚡
 
-### `npm run eject`
+1. Clone the repository:
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```bash
+git clone  https://github.com/vignesh321345/Gradious.git
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+2. Navigate to project folder:
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+```bash
+cd client
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+3. Install dependencies:
 
-## Learn More
+```bash
+npm install
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+4. Start the development server:
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```bash
+npm start
+```
 
-### Code Splitting
+5. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+---
 
-### Analyzing the Bundle Size
+## Usage 🏃
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+1. **Signup**: Create a new account.
+2. **Login**: Enter your credentials to access the dashboard.
+3. **Dashboard**: Use sidebar to navigate between features:
 
-### Making a Progressive Web App
+   * Deposit / Withdraw money
+   * Transfer money to other users
+   * View transaction history
+   * Update profile details
+4. **Logout**: Click logout to end the session.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+---
 
-### Advanced Configuration
+## Notes 📌
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+* This app uses **localStorage**, so data will persist in your browser.
+* For production, you should replace localStorage with a backend (Node.js, Express, MongoDB).
 
-### Deployment
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## Future Enhancements 
 
-### `npm run build` fails to minify
+* Add **real backend and database**.
+* Add **user authentication with JWT**.
+* Make the **UI fully responsive** with mobile-friendly sidebar.
+* Add **charts for transactions and balance history**.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+Email: vigneshmanoj842@gmail.com
+GitHub:  https://github.com/vignesh321345/Gradious.git
